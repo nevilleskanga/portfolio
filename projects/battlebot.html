@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Battle Bot | Neville Kanga</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                NK
+            </a>
+
+            <div class="nav-links">
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#experience">Experience</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- PROJECT -->
+    <main class="project-page">
+
+        <div class="container">
+
+            <a href="../index.html#projects" class="back-link">
+                ← Back to Projects
+            </a>
+
+
+            <!-- PROJECT HEADER -->
+            <div class="project-header">
+
+                <p class="eyebrow">
+                    ME 210 • UT AUSTIN
+                </p>
+
+                </p>
+
+            </div>
+
+
+            <!-- GALLERY + DESCRIPTION -->
+            <div class="project-layout">
+
+
+                <!-- LEFT: PHOTO GALLERY -->
+                <div class="photo-gallery">
+
+
+                    <!-- PHOTO 1 - FEATURED -->
+                    <div
+                        class="gallery-item gallery-featured"
+                        onclick="openLightbox(
+                            '../images/battlebot/IMG_9032.jpeg',
+                            'Battle Bot Internal Components',
+                            
+                        )"
+                    >
+
+                        <img
+                            src="../images/battlebot/IMG_9032.jpeg"
+                            alt="Battle Bot internal components"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 2 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/battlebot/IMG_9029.jpeg',
+                            'Battle Bot Assembly',
+                            
+                        )"
+                    >
+
+                        <img
+                            src="../images/battlebot/IMG_9029.jpeg"
+                            alt="Battle Bot assembly"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 3 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/battlebot/IMG_9031.jpeg',
+                            'Battle Bot Side View',
+                            
+                        )"
+                    >
+
+                        <img
+                            src="../images/battlebot/IMG_9031.jpeg"
+                            alt="Battle Bot side view"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 4 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/battlebot/IMG_8788.jpg',
+                            'Battle Bot Electronics',
+                            
+                        )"
+                    >
+
+                        <img
+                            src="../images/battlebot/IMG_8788.jpg"
+                            alt="Battle Bot electronics"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 5 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/battlebot/labeledparts.png',
+                            'Battle Bot Components',
+                            
+                        )"
+                    >
+
+                        <img
+                            src="../images/battlebot/labeledparts.png"
+                            alt="Labeled Battle Bot components"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT: PROJECT DESCRIPTION -->
+                <aside class="project-description">
+
+                    <h2>
+                        Battle Bot
+                    </h2>
+
+                    <p class="project-subtitle">
+                        August 2025 - December 2025
+                        <br>Mechanical Engineering Design Project
+                    </p>
+
+
+                    <!-- WRITE YOUR PROJECT DESCRIPTION BELOW -->
+
+                    <p>
+                        The Battle Bot project was a team-based engineering design project focused on designing and manufacturing a remote-controlled three-wheeled vehicle within a 10" × 10" × 10" size constraint. The objective was to complete an obstacle course with changes in elevation and surface conditions, requiring the Battle Bot to maintain traction and navigate different terrain.
+                    </p>
+
+                    <p>
+                        As the electronics lead, I worked with a team of five throughout the engineering design cycle, from initial design and component selection through manufacturing, assembly, and testing. I was primarily responsible for configuring the electrical and powertrain system, integrating the battery pack, electronic speed controllers, motors, and kill switch. Since the objective was not time-based, I selected motors with a greater focus on torque rather than top speed to provide better performance when navigating changes in elevation and uneven surfaces. I also performed soldering and wiring to ensure secure connections and reliable power delivery.
+                    </p>
+
+                    <p>
+                        <br><br>Technical Skills Used: CAD (SolidWorks), Wiring and Soldering, Prototyping, Testing
+                    </p>
+
+                    <p>
+                        <!-- Add more paragraphs as needed. -->
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div
+        id="lightbox"
+        class="lightbox"
+        onclick="closeLightbox(event)"
+    >
+
+        <button
+            class="lightbox-close"
+            onclick="closeLightbox()"
+            aria-label="Close"
+        >
+            ×
+        </button>
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                src=""
+                alt=""
+            >
+
+            <div class="lightbox-caption">
+
+                <h3 id="lightbox-title"></h3>
+
+                <p id="lightbox-description"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Neville Kanga
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

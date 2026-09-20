@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Longhorn Rocketry Association | Neville Kanga</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                NK
+            </a>
+
+            <div class="nav-links">
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#experience">Experience</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- PROJECT -->
+    <main class="project-page">
+
+        <div class="container">
+
+            <a href="../index.html#projects" class="back-link">
+                ← Back to Projects
+            </a>
+
+
+            <!-- PROJECT HEADER -->
+            <div class="project-header">
+
+                <p class="eyebrow">
+                    LONGHORN ROCKETRY ASSOCIATION • UT AUSTIN
+                </p>
+
+
+                </p>
+
+            </div>
+
+
+            <!-- GALLERY + DESCRIPTION -->
+            <div class="project-layout">
+
+
+                <!-- LEFT: PHOTO + VIDEO GALLERY -->
+                <div class="photo-gallery">
+
+
+                    <!-- VIDEO - FEATURED -->
+                    <div
+                        class="gallery-item gallery-featured"
+                        onclick="openVideoLightbox(
+                            '../images/LRA/IMG_4910.mov',
+                            'Testing airbrake deployment.',
+                            ''
+                        )"
+                    >
+
+                        <video
+                            src="../images/LRA/IMG_4910.mov"
+                            muted
+                            autoplay
+                            loop
+                            playsinline
+                        ></video>
+
+                        <div class="gallery-overlay">
+                            <span>Play video</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 2 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/LRA/IMG_4911.jpg',
+                            'Airbrake Hardware',
+                            ''
+                        )"
+                    >
+
+                        <img
+                            src="../images/LRA/IMG_4911.jpg"
+                            alt="Airbrake hardware"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 3 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/LRA/IMG_4913.jpg',
+                            'Airbrake Hardware',
+                            ''
+                        )"
+                    >
+
+                        <img
+                            src="../images/LRA/IMG_4913.jpg"
+                            alt="Airbrake hardware"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 4 -->
+                    <div
+                        class="gallery-item gallery-full"
+                        onclick="openLightbox(
+                            '../images/LRA/Screenshot_2026-09-15_at_5.16.33_PM.png',
+                            '3-DOF Simulink Model',
+                            ''
+                        )"
+                    >
+
+                        <img
+                            src="../images/LRA/Screenshot_2026-09-15_at_5.16.33_PM.png"
+                            alt="3-DOF Simulink Model"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT: PROJECT DESCRIPTION -->
+                <aside class="project-description">
+
+                    <h2>
+                        Longhorn Rocketry Association
+                    </h2>
+
+                    <p class="project-subtitle">
+                        January 2026 - Present
+                        <br>UT Austin Rocketry Team
+                    </p>
+
+
+                    <!-- PROJECT DESCRIPTION -->
+
+                    <p>
+                        Longhorn Rocketry Association (LRA) is UT Austin’s student rocketry organization, focused on designing, building, and launching high-powered rockets. As a Controls Engineer since January 2026, I have worked on developing flight control systems in MATLAB and Simulink for an active airbrake mechanism to improve apogee targeting and altitude regulation.
+                    </p>
+
+                    <p>
+                        The current control system uses a 3-DOF rocket dynamics model and feedback control algorithms to determine airbrake deployment throughout flight. Following earlier test launches where the airbrake system experienced malfunctions, I am working toward improving the control system’s reliability by detecting abnormal changes in flight conditions and incorporating both IMU and barometric data for more reliable altitude and flight-state estimation. Future development will also include transitioning the model from 3-DOF to 6-DOF and implementing the control system in Python or C++ for onboard flight hardware.
+                    </p>
+
+                    <p>
+                        <br><br>Technical Skills Used: MATLAB, Simulink, 3-DOF Dynamics Modeling
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div
+        id="lightbox"
+        class="lightbox"
+        onclick="closeLightbox(event)"
+    >
+
+        <button
+            class="lightbox-close"
+            onclick="closeLightbox()"
+            aria-label="Close"
+        >
+            ×
+        </button>
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                src=""
+                alt=""
+            >
+
+            <div class="lightbox-caption">
+
+                <h3 id="lightbox-title"></h3>
+
+                <p id="lightbox-description"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- VIDEO LIGHTBOX -->
+    <div
+        id="video-lightbox"
+        class="lightbox"
+        onclick="closeVideoLightbox(event)"
+    >
+
+        <button
+            class="lightbox-close"
+            onclick="closeVideoLightbox()"
+            aria-label="Close video"
+        >
+            ×
+        </button>
+
+        <div class="lightbox-content">
+
+            <video
+                id="lightbox-video"
+                controls
+                playsinline
+            ></video>
+
+            <div class="lightbox-caption">
+
+                <h3 id="lightbox-video-title"></h3>
+
+                <p id="lightbox-video-description"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Neville Kanga
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

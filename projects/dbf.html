@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Texas Flight| Neville Kanga</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                NK
+            </a>
+
+            <div class="nav-links">
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#experience">Experience</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- PROJECT -->
+    <main class="project-page">
+
+        <div class="container">
+
+            <a href="../index.html#projects" class="back-link">
+                ← Back to Projects
+            </a>
+
+
+            <!-- PROJECT HEADER -->
+            <div class="project-header">
+
+<p class="eyebrow">
+    TEXAS FLIGHT (DBF) • UT AUSTIN
+</p>
+
+
+
+            </div>
+
+
+            <!-- GALLERY + DESCRIPTION -->
+            <div class="project-layout">
+
+
+                <!-- LEFT: PHOTO GALLERY -->
+                <div class="photo-gallery">
+
+
+                    <!-- PHOTO 1 - FEATURED -->
+                    <div
+                        class="gallery-item gallery-featured"
+                        onclick="openLightbox(
+                            '../images/dbf/fuselage_layup.webp',
+                            'Fuselage composite layup',
+                            'Composite wet layup during fabrication of the aircraft fuselage.'
+                        )"
+                    >
+
+                        <img
+                            src="../images/dbf/fuselage_layup.webp"
+                            alt="Fuselage composite layup"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 2 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/dbf/finihseddeseulagewithpatchesandrovings.webp',
+                            'Finished fuselage structure',
+                            'Finished fuselage structure featuring composite patches and rovings.'
+                        )"
+                    >
+
+                        <img
+                            src="../images/dbf/finihseddeseulagewithpatchesandrovings.webp"
+                            alt="Finished fuselage structure"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 3 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/dbf/landinggearlayup.webp',
+                            'Landing gear layup',
+                            'Composite layup for the aircraft landing gear.'
+                        )"
+                    >
+
+                        <img
+                            src="../images/dbf/landinggearlayup.webp"
+                            alt="Landing gear composite layup"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 4 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/dbf/strengthtest.webp',
+                            'Structural strength testing',
+                            'Structural testing used to evaluate the strength and performance of aircraft components.'
+                        )"
+                    >
+
+                        <img
+                            src="../images/dbf/strengthtest.webp"
+                            alt="Structural strength testing"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 5 -->
+                    <div
+                        class="gallery-item"
+                        onclick="openLightbox(
+                            '../images/dbf/vaccumbagging.jpg',
+                            'Vacuum bagging',
+                            'Vacuum bagging process used to consolidate composite layers during manufacturing.'
+                        )"
+                    >
+
+                        <img
+                            src="../images/dbf/vaccumbagging.jpg"
+                            alt="Vacuum bagging"
+                        >
+
+                        <div class="gallery-overlay">
+                            <span>View image</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT: PROJECT DESCRIPTION -->
+                <aside class="project-description">
+
+                    <h2>
+                        Texas Flight
+                    </h2>
+
+                    <p class="project-subtitle">
+                        September 2024 - Present
+                        <br>UT Austin Design/Build/Fly Team
+                    </p>
+
+
+                    <!-- WRITE YOUR PROJECT DESCRIPTION BELOW -->
+
+                    <p>
+                        Texas Flight is UT Austin’s Design/Build/Fly (DBF) team, which competes in AIAA’s international RC aircraft competition. As a member of the structures team since August 2024, I worked with a team to manufacture composite-based aircraft components, including the fuselage and landing gear, using wet layup techniques. At the 2024-2025 Design/Build/Fly competition, we placed 6th internationally out of 112 teams.
+                    </p>
+
+                    <p>
+                        We fabricated the primary airframe using vacuum-bagged wet layups with fiberglass skins applied over 3D-printed PLA molds. Fiberglass was used as the baseline material for its stiffness, impact tolerance, low cost, and ability to form complex aerodynamic shapes. Targeted carbon fiber and Kevlar reinforcements were added to high-stress areas such as the wing and motor mounts and landing gear interfaces, while carbon and aramid tow were used as longitudinal stiffeners inside the fuselage to reduce deformation from tail loads.  
+                    </p>
+
+                    <p>
+                       <br><br> Technical Skills Used: 3D CAD (SolidWorks), Composite Layup and Fabrication, Prototyping, Post-Processing Techniques, Microsoft Suite
+                    </p>
+
+                    <p>
+                        <!-- Add more paragraphs as needed. -->
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div
+        id="lightbox"
+        class="lightbox"
+        onclick="closeLightbox(event)"
+    >
+
+        <button
+            class="lightbox-close"
+            onclick="closeLightbox()"
+            aria-label="Close image"
+        >
+            ×
+        </button>
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-image"
+                src=""
+                alt=""
+            >
+
+            <div class="lightbox-caption">
+
+                <h3 id="lightbox-title"></h3>
+
+                <p id="lightbox-description"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Neville Kanga
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>
